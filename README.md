@@ -28,15 +28,21 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
    4.	Once you finish the drawing the rectangle.
    5.	Click Finish Sketch after completing.
         <img width="1920" height="1080" alt="Screenshot (38) - Copy" src="https://github.com/user-attachments/assets/0b7125e9-e629-4e28-8ac8-5f64a707a0ab" />
+
+		
  ### STEP-4: Extrude Rectangle in XZ Plane
    1.	Select Extrude.
    2.	Select the Rectangle sketch.
    4.	Type in the value of 30mm to extrude and press enter to accept the value 
          <img width="1920" height="1080" alt="Screenshot (39)" src="https://github.com/user-attachments/assets/62e47f81-f3ee-42bb-bc5a-9c16c9b83d06" />
+
+		 
  ### STEP-5:  Start the sketch command
    Select Sketch > Create Sketch.
+
  ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
+   Select the FRON SURFACE of rectangular block
+   
  ### STEP-7: Create a CIRCLE 
    1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
    2.	Type the diameter 50mm.
@@ -59,6 +65,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 	3. Click Finish Sketch.
 	4. extrude the sketch.
 ## OUTPUT
+
+
 
 <img width="1920" height="1080" alt="Screenshot (28)" src="https://github.com/user-attachments/assets/4404b051-02bf-4492-86b7-acc6224d4893" />
 
